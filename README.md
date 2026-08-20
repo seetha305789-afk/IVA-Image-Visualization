@@ -2,9 +2,8 @@
 
 An interactive image visualization and processing web application built with **Python and Streamlit**.
 
-## 🚀 Live Application
-
-👉 [Open IVA Image Visualization](https://iva-image-visualization-ytazmmmkszdbpwjfxdnvrf.streamlit.app/)
+**Live App:**
+https://iva-image-visualization-ytazmmmkszdbpwjfxdnvrf.streamlit.app/
 
 ## 📌 About the Project
 
@@ -32,9 +31,6 @@ The application is built using **Streamlit**, making it lightweight, easy to dep
 ## 🌐 Deployment
 
 The application is deployed using **Streamlit Community Cloud** and is available online without requiring local installation.
-
-**Live App:**
-https://iva-image-visualization-ytazmmmkszdbpwjfxdnvrf.streamlit.app/
 
 ## 📁 Project Structure
 
